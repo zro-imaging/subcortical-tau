@@ -1,0 +1,20 @@
+# Never commit data, images or results
+*.mat
+*.nii
+*.nii.gz
+*.gii
+*.tif
+*.tiff
+*.png
+*.jpg
+*.pdf
+*.xlsx
+*.pptx
+*.docx
+*.zip
+# Participant-level tables; atlas label tables are allowed explicitly below
+*.csv
+!**/atlases/*.csv
+.DS_Store
+*.asv
+*~
